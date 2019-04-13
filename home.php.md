@@ -12,7 +12,7 @@
 
 <center>
 
-<marquee>Terimakasih telah mengunjungi ALx Branches | Kritik dan Saran bisa di sampaikan melalui Email : alx.wahid@gmail.com</marquee>
+<marquee>Terimakasih telah mengunjungi my Branches | Kritik dan Saran bisa di sampaikan melalui Email : alx.wahid@gmail.com</marquee>
 
 </body>
 
